@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Zeeshan Khan 👋
 
-<!--
-**Zeeshan-Khan17/Zeeshan-Khan17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- B.Tech Computer Science and Engineering student
+- Currently learning programming and computer science
+- Interested in software engineering, game development and debugging
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open Source Contributions
+
+### Project IGI Studio — v2.3.2
+
+December 2026
+
+Investigated six software issues involving mission lighting,
+vehicle behaviour and game crashes.
+
+- Conducted gameplay testing and bug reproduction.
+- Provided AI-assisted source analysis, candidate patches
+  and regression tests.
+- Four reported issues were confirmed and fixed by the maintainer.
+- Officially credited in the v2.3.2 release notes.
+
+### Contribution Evidence
+
+- [Original Bug Report #20](https://github.com/NaumanHSA/project-igi-studio/issues/20)
+- [Official Release and Recognition](https://github.com/NaumanHSA/project-igi-studio/releases/tag/v2.3.2)
+- [Official Bug-Fix Commit](https://github.com/NaumanHSA/project-igi-studio/commit/e7152bd)
+- [Archived Release Notes](https://web.archive.org/web/20261226101250/https://github.com/NaumanHSA/project-igi-studio/releases/tag/v2.3.2)
+- [Archived Bug Report](https://web.archive.org/web/20261226101649/https://github.com/NaumanHSA/project-igi-studio/issues/20)
